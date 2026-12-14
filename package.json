@@ -40,9 +40,9 @@
     "typebox": "*"
   },
   "devDependencies": {
-    "@types/node": "^26.1.1",
-    "typebox": "latest",
+    "@types/node": "^26.6.12",
+    "typebox": "1.4.9",
     "typescript": "latest",
-    "vitest": "latest"
+    "vitest": "4.1.12"
   }
 }
