@@ -41,8 +41,8 @@
   },
   "devDependencies": {
     "@types/node": "^26.6.12",
-    "typebox": "1.4.9",
-    "typescript": "latest",
+    "typebox": "1.4.10",
+    "typescript": "7.1.2",
     "vitest": "4.1.12"
   }
 }
